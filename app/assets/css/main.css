@@ -199,8 +199,6 @@ a {
   }
 
   .tech-grid {
-    flex-direction: column;
-    align-items: center;
     gap: 15px;
     padding: 0;
   }
@@ -410,7 +408,7 @@ a {
 .tech-grid {
   display: flex;
   justify-content: center;
-  gap: 20px;
+  gap: 8px;
   margin-top: 30px;
   padding: 0 20px;
   margin-bottom: 100px;
@@ -419,25 +417,27 @@ a {
 
 .tech-card {
   display: flex;
-  width: 90px;
-  height: 90px;
+  box-sizing: border-box;
+  width: 112px;
+  height: 124px;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  border-radius: 10px;
-  padding: 20px;
+  border-left-width: 6px;
+  border-radius: 0;
+  padding: 10px 6px;
   background: #404040;
   font-family: 'Inter', sans-serif;
 }
 
 .tech-card img {
-  width: 80px;
-  height: 80px;
+  width: 64px;
+  height: 64px;
   object-fit: contain;
 }
 
 .tech-card h3 {
-  margin-top: 10px;
+  margin-top: 12px;
   color: #E0E0E0;
   font-size: 15px;
   white-space: nowrap;
