@@ -538,6 +538,8 @@ a {
   align-items: center;
   flex-direction: column;
   gap: 10px;
+  /* Skip past the heading so the links line up with the middle of the paragraph. */
+  margin-top: 92px;
 }
 
 .social-link {
@@ -791,5 +793,9 @@ a {
 
   .contact-section {
     gap: 20px;
+  }
+
+  .social-links {
+    margin-top: 0;
   }
 }
