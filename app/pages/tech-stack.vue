@@ -13,15 +13,15 @@ const technologies = [
   { name: 'HTML', image: '/pictures/html-logo.png', alt: 'HTML Logo', category: 'frontend' as const },
   { name: 'CSS', image: '/pictures/css-logo.png', alt: 'CSS Logo', category: 'frontend' as const },
   { name: 'JavaScript', image: '/pictures/javascript-logo.png', alt: 'JavaScript Logo', category: 'frontend' as const },
-  { name: 'TypeScript', image: '/pictures/typescript-logo.png', alt: 'TypeScript Logo', category: 'frontend' as const },
   { name: 'Vue.js', image: '/pictures/vuejs-logo.png', alt: 'Vue.js Logo', category: 'frontend' as const },
-  { name: 'Nuxt', image: '/pictures/nuxt-logo.png', alt: 'Nuxt Logo', category: 'frontend' as const },
   { name: 'SQL', image: '/pictures/mysql-logo.png', alt: 'SQL Logo', category: 'database' as const },
   { name: 'PostgreSQL', image: '/pictures/postgresql-logo.png', alt: 'PostgreSQL Logo', category: 'database' as const },
   { name: 'MongoDB', image: '/pictures/mongodb-logo.png', alt: 'MongoDB Logo', category: 'database' as const },
   { name: 'VS Code', image: '/pictures/visual-studio-code-logo.png', alt: 'Visual Studio Code Logo', category: 'devtools' as const },
   { name: 'Git', image: '/pictures/git-logo.png', alt: 'Git Logo', category: 'devtools' as const },
-  { name: 'GitHub', image: '/pictures/github-logo.png', alt: 'GitHub Logo', category: 'devtools' as const }
+  { name: 'GitHub', image: '/pictures/github-logo.png', alt: 'GitHub Logo', category: 'devtools' as const },
+  { name: 'Nuxt', image: '/pictures/nuxt-logo.png', alt: 'Nuxt Logo', category: 'frameworks' as const },
+  { name: 'TypeScript', image: '/pictures/typescript-logo.png', alt: 'TypeScript Logo', category: 'frameworks' as const }
 ]
 
 const categoryLabels = [
