@@ -27,7 +27,8 @@ const technologies = [
 const categoryLabels = [
   { label: 'Frontend', category: 'frontend' },
   { label: 'Database', category: 'database' },
-  { label: 'Development Tools', category: 'devtools' }
+  { label: 'Development Tools', category: 'devtools' },
+  { label: 'Frameworks', category: 'frameworks' }
 ]
 </script>
 
