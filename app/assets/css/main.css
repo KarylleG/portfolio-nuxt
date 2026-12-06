@@ -79,9 +79,11 @@ a {
   font-family: 'Inter', sans-serif;
 }
 
+/* "Hobbies": a section heading, smaller than the page's main "About Me" title. */
 .about-section + .page-title {
   margin-top: 30px;
   margin-bottom: 40px;
+  font-size: clamp(1.75rem, 4vw, 2.5rem);
   font-weight: bold;
   text-align: center;
 }
@@ -363,29 +365,37 @@ a {
   font-family: 'Inter', sans-serif;
 }
 
-.hobby-card:hover,
 .tech-card:hover {
   transform: translateY(-8px);
   background: #4A4A4A;
   box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
 }
 
-.hobby-card h3,
-.hobby-card p {
-  text-align: center;
+.hobby-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  margin: 4px auto 12px;
+  border-radius: 50%;
+  background: #2B2B2B;
+  color: #E0E0E0;
+  font-size: 22px;
 }
 
 .hobby-card h3 {
-  padding-top: 3px;
   font-weight: bold;
   font-family: 'Poppins', sans-serif;
   font-size: 25px;
-  transition: color 0.3s ease;
+  text-align: center;
 }
 
+/* Left-aligned: long centered paragraphs are harder to read. */
 .hobby-card p {
   padding: 10px;
   line-height: 1.5;
+  text-align: left;
 }
 
 .tech-intro {
@@ -853,7 +863,6 @@ a {
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  .hobby-card,
   .tech-card {
     transition: background-color 0.3s ease, box-shadow 0.3s ease, transform 0.3s ease;
   }
