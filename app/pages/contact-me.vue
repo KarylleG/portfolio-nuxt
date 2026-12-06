@@ -15,8 +15,8 @@ useSeoMeta({
       <PageTitle text="Get in Touch!" />
       <p>Hi there! I’d love to hear from you and get to know you better. Whether you have questions, ideas, or just want to say hello, feel free to reach out. I enjoy connecting with people and sharing thoughts on anything interesting. Don’t hesitate to drop a message anytime—I’m always happy to chat. Looking forward to hearing from you soon!</p>
       <div class="social-links">
-        <SocialLinkButton label="LinkedIn" image="/pictures/linkedin-logo.png" url="https://www.linkedin.com/in/karylle-gimalalud-b8ab68400/" />
-        <SocialLinkButton label="GitHub" image="/pictures/github-logo.png" url="https://github.com/KarylleG" />
+        <SocialLinkButton label="LinkedIn" image="/pictures/linkedin-logo.webp" url="https://www.linkedin.com/in/karylle-gimalalud-b8ab68400/" />
+        <SocialLinkButton label="GitHub" image="/pictures/github-logo.webp" url="https://github.com/KarylleG" />
       </div>
     </div>
     <ContactForm />

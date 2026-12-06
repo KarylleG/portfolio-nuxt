@@ -4,7 +4,7 @@ useSeoMeta({
   description: 'Karylle Gimalalud portfolio and professional profile.',
   ogTitle: 'Home | Karylle Gimalalud',
   ogDescription: 'Karylle Gimalalud portfolio and professional profile.',
-  ogImage: '/pictures/about-me-profile.png',
+  ogImage: '/pictures/about-me-profile-og.jpg',
   twitterCard: 'summary'
 })
 </script>

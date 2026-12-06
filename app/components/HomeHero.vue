@@ -1,6 +1,6 @@
 <template>
   <section class="home-hero">
-    <img src="/pictures/about-me-profile.png" alt="Karylle Gimalalud">
+    <img src="/pictures/about-me-profile.webp" alt="Karylle Gimalalud">
     <h1 class="hero-name">Karylle Gimalalud</h1>
     <h3 class="hero-role">Aspiring Database Administrator</h3>
     <div class="hero-links mx-auto">

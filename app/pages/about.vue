@@ -7,7 +7,7 @@ useSeoMeta({
   description: 'Learn more about Karylle Gimalalud, her interests, and her programming journey.',
   ogTitle: 'About | Karylle Gimalalud',
   ogDescription: 'Learn more about Karylle Gimalalud, her interests, and her programming journey.',
-  ogImage: '/pictures/about-me-profile.png',
+  ogImage: '/pictures/about-me-profile-og.jpg',
   twitterCard: 'summary'
 })
 
@@ -34,7 +34,7 @@ const hobbies = [
   <div class="page-section">
     <section class="about-section">
       <div class="about-image">
-        <img src="/pictures/about-me-profile.png" alt="Karylle Gimalalud">
+        <img src="/pictures/about-me-profile.webp" alt="Karylle Gimalalud">
       </div>
       <div class="about-text">
         <PageTitle text="About Me" />
