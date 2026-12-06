@@ -190,12 +190,12 @@ a {
   }
 
   .tech-card img {
-    width: 60px;
-    height: 60px;
+    width: 48px;
+    height: 48px;
   }
 
   .tech-card h3 {
-    font-size: 13px;
+    font-size: 12px;
   }
 
   .contact-text {
@@ -404,29 +404,33 @@ a {
 .tech-card {
   display: flex;
   box-sizing: border-box;
-  width: 112px;
-  height: 124px;
+  width: 100px;
+  height: 112px;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
-  border-left-width: 6px;
+  justify-content: flex-start;
+  border-left-width: 5px;
   border-radius: 0;
-  padding: 10px 6px;
+  padding: 14px 6px 8px;
   background: #404040;
   font-family: 'Inter', sans-serif;
 }
 
+/* Icons start at the same height in every tile, so a name that wraps
+   to two lines (e.g. "Android Studio") doesn't push its icon up. */
 .tech-card img {
-  width: 64px;
-  height: 64px;
+  width: 52px;
+  height: 52px;
+  flex-shrink: 0;
   object-fit: contain;
 }
 
 .tech-card h3 {
-  margin-top: 12px;
+  margin-top: 10px;
   color: #E0E0E0;
-  font-size: 15px;
-  white-space: nowrap;
+  font-size: 13px;
+  line-height: 1.2;
+  text-align: center;
 }
 
 .frontend {
