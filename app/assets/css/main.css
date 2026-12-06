@@ -594,51 +594,142 @@ a {
 }
 
 /*
- * Fill the screen below the 65px navbar and center the content.
- * A grid puts the heading and paragraph in one column and the links beside
- * the paragraph's row, so the links stay centered on the paragraph however
- * long it is or however the heading wraps.
+ * Fill the screen below the 65px navbar and center the content:
+ * the text and social links on the left, the message form card on the right.
  */
 .contact-section {
   display: grid;
   min-height: calc(100vh - 65px);
-  grid-template-columns: minmax(0, 500px) auto;
+  grid-template-columns: minmax(0, 500px) minmax(0, 420px);
   align-content: center;
+  align-items: center;
   justify-content: center;
-  column-gap: 40px;
+  gap: 56px;
   padding: 40px 20px;
 }
 
-.contact-text {
-  display: contents;
-}
-
 .contact-text .page-title {
-  grid-column: 1;
-  grid-row: 1;
   font-weight: bold;
   text-align: left;
 }
 
-.contact-text p {
-  grid-column: 1;
-  grid-row: 2;
-}
-
 .social-links {
   display: flex;
-  grid-column: 2;
-  grid-row: 2;
-  align-self: center;
-  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+/* Message form card, on the right of the text (below it on small screens). */
+.contact-card {
+  box-sizing: border-box;
+  border-radius: 16px;
+  padding: 28px;
+  background: #404040;
+  color: #E0E0E0;
+  font-family: 'Inter', sans-serif;
+  text-align: left;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.contact-card h2 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.contact-card-intro {
+  margin-top: 4px;
+  color: #B5B5B5;
+  font-size: 14px;
+}
+
+.contact-form {
+  display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.contact-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.contact-field label {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.contact-field input,
+.contact-field textarea {
+  box-sizing: border-box;
+  width: 100%;
+  border: 1px solid #5A5A5A;
+  border-radius: 10px;
+  padding: 10px 14px;
+  background: #2B2B2B;
+  color: #E0E0E0;
+  font-size: 15px;
+}
+
+.contact-field textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.contact-field input::placeholder,
+.contact-field textarea::placeholder {
+  color: #8A8A8A;
+}
+
+.contact-field input:focus,
+.contact-field textarea:focus {
+  border-color: #E0E0E0;
+  outline: none;
+}
+
+.contact-submit {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 42px;
+  border: 0;
+  border-radius: 999px;
+  background: #E0E0E0;
+  color: #2B2B2B;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+}
+
+.contact-submit:hover {
+  background: #FFFFFF;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+}
+
+.contact-submit:active {
+  background: #CFCFCF;
+}
+
+.contact-submit:focus-visible {
+  outline: 2px solid #FFFFFF;
+  outline-offset: 3px;
+}
+
+.contact-form-status {
+  color: #B5B5B5;
+  font-size: 13px;
+  line-height: 1.4;
 }
 
 /* Same 38px pill as the site's other secondary buttons. */
 .social-link {
   display: flex;
-  width: 190px;
+  width: 160px;
   height: 38px;
   box-sizing: border-box;
   align-items: center;
@@ -891,7 +982,8 @@ a {
 
   .hero-links .portfolio-button,
   .cert-verify-button,
-  .social-link {
+  .social-link,
+  .contact-submit {
     transition: background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
   }
 }
@@ -935,14 +1027,17 @@ a {
     text-align: center;
   }
 
-  /* One column on small screens: heading, paragraph, then the links. */
+  /* One column on small screens: the text and links first, then the form. */
   .contact-section {
     grid-template-columns: minmax(0, 500px);
+    gap: 32px;
   }
 
   .social-links {
-    grid-column: 1;
-    grid-row: 3;
-    margin-top: 20px;
+    justify-content: center;
+  }
+
+  .contact-card {
+    padding: 22px;
   }
 }
