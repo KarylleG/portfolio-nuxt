@@ -3,8 +3,8 @@ defineProps<{
   title: string
   image: string
   alt: string
-  verification: string
-  verifyUrl: string
+  verification?: string
+  verifyUrl?: string
   provider: string
 }>()
 
@@ -23,8 +23,10 @@ const emit = defineEmits<{
     <div class="card-body items-center gap-3 text-center">
       <h2 class="card-title">{{ title }}</h2>
       <p>Issued by {{ provider }}</p>
-      <p>Verification code: {{ verification }}</p>
-      <div class="card-actions mt-auto pt-2">
+      <p v-if="verification">Verification code: {{ verification }}</p>
+      <!-- Holds the code's line so the Verify button sits at the same height on every card. -->
+      <p v-else class="invisible" aria-hidden="true">Verification code</p>
+      <div v-if="verifyUrl" class="card-actions mt-auto pt-2">
         <a
           class="cert-verify-button"
           :href="verifyUrl"

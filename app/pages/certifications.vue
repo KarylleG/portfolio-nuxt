@@ -19,7 +19,9 @@ const professionalCertificates = [
 
 const courseCertificates = [
   { title: 'Software Engineering', image: '/pictures/gimalalud-certification-saylor-software-engineering.jpg', alt: 'Software Engineering Certificate', verification: '8335351152KG', verifyUrl: 'https://learn.saylor.org/admin/tool/certificate/index.php', provider: 'Saylor' },
-  { title: 'Modern Database', image: '/pictures/gimalalud-certification-saylor-modern-database.jpg', alt: 'Modern Database Certificate', verification: '9868071098KG', verifyUrl: 'https://learn.saylor.org/admin/tool/certificate/index.php', provider: 'Saylor' }
+  { title: 'Modern Database', image: '/pictures/gimalalud-certification-saylor-modern-database.jpg', alt: 'Modern Database Certificate', verification: '9868071098KG', verifyUrl: 'https://learn.saylor.org/admin/tool/certificate/index.php', provider: 'Saylor' },
+  { title: 'Python Essentials 1', image: '/pictures/gimalalud-certification-cisco-python-essentials-1.png', alt: 'Python Essentials 1 Certificate', verifyUrl: 'https://www.credly.com/badges/db5e5a04-7fe3-458e-829f-13dfa299c7f4/public_url', provider: 'Cisco Networking Academy' },
+  { title: 'Networking Basics', image: '/pictures/gimalalud-certification-cisco-networking-basics.png', alt: 'Networking Basics Certificate', verifyUrl: 'https://www.credly.com/badges/c5b88409-f414-42e8-8fb7-60c1f06a5e63/public_url', provider: 'Cisco Networking Academy' }
 ]
 
 const lightboxImage = ref<string | null>(null)
