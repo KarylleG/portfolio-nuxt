@@ -40,6 +40,23 @@ export default {
           'base-300': '#5A5A5A',
           'base-content': '#E0E0E0'
         }
+      },
+      {
+        // Light theme for the sun/moon button (ThemeToggle.vue).
+        'portfolio-light': {
+          primary: '#5A5A5A',
+          'primary-content': '#FFFFFF',
+          secondary: '#FFFFFF',
+          'secondary-content': '#2B2B2B',
+          accent: '#2B2B2B',
+          'accent-content': '#FFFFFF',
+          neutral: '#E0E0E0',
+          'neutral-content': '#2B2B2B',
+          'base-100': '#FFFFFF',
+          'base-200': '#F0F0F0',
+          'base-300': '#DCDCDC',
+          'base-content': '#2B2B2B'
+        }
       }
     ],
     darkTheme: 'portfolio'
