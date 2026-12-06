@@ -25,8 +25,15 @@ const emit = defineEmits<{
       <p>Issued by {{ provider }}</p>
       <p>Verification code: {{ verification }}</p>
       <div class="card-actions mt-auto pt-2">
-        <a class="btn btn-primary" :href="verifyUrl" target="_blank" rel="noopener noreferrer">
+        <a
+          class="cert-verify-button"
+          :href="verifyUrl"
+          target="_blank"
+          rel="noopener noreferrer"
+          :aria-label="`Verify ${title} certificate on ${provider} (opens in a new tab)`"
+        >
           Verify
+          <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true" />
         </a>
       </div>
     </div>

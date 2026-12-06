@@ -482,6 +482,44 @@ a {
   font-weight: bold;
 }
 
+/* Same pill as the navbar and home page buttons, filled light as the card's one action. */
+.cert-verify-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 38px;
+  box-sizing: border-box;
+  border-radius: 999px;
+  padding: 0 22px;
+  background: #E0E0E0;
+  color: #2B2B2B;
+  font-family: 'Inter', sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+}
+
+.cert-verify-button i {
+  font-size: 12px;
+}
+
+.cert-verify-button:hover {
+  background: #FFFFFF;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+  transform: translateY(-1px);
+}
+
+.cert-verify-button:active {
+  background: #CFCFCF;
+  transform: none;
+}
+
+.cert-verify-button:focus-visible {
+  outline: 2px solid #FFFFFF;
+  outline-offset: 3px;
+}
+
 .lightbox {
   display: flex;
   position: fixed;
@@ -820,7 +858,8 @@ a {
     transition: background-color 0.3s ease, box-shadow 0.3s ease, transform 0.3s ease;
   }
 
-  .hero-links .portfolio-button {
+  .hero-links .portfolio-button,
+  .cert-verify-button {
     transition: background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
   }
 }
