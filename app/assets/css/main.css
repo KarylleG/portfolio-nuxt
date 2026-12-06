@@ -1002,19 +1002,35 @@ a {
   }
 }
 
+/*
+ * Contact page: one column below 1024px, where two columns would squeeze
+ * to about 350px each. The text and links come first, then the form.
+ */
+@media (max-width: 1024px) {
+  .contact-section {
+    grid-template-columns: minmax(0, 500px);
+    gap: 32px;
+  }
+
+  .contact-text,
+  .contact-text .page-title {
+    text-align: center;
+  }
+
+  .social-links {
+    justify-content: center;
+  }
+}
+
 @media (max-width: 768px) {
   .page-title {
     font-size: 30px;
   }
 
-  .about-section,
-  .contact-section {
-    flex-direction: column;
-    text-align: center;
-  }
-
   .about-section {
+    flex-direction: column;
     padding: 35px 0;
+    text-align: center;
   }
 
   .about-text {
@@ -1022,19 +1038,8 @@ a {
     text-align: center;
   }
 
-  .about-text .page-title,
-  .contact-text .page-title {
+  .about-text .page-title {
     text-align: center;
-  }
-
-  /* One column on small screens: the text and links first, then the form. */
-  .contact-section {
-    grid-template-columns: minmax(0, 500px);
-    gap: 32px;
-  }
-
-  .social-links {
-    justify-content: center;
   }
 
   .contact-card {
