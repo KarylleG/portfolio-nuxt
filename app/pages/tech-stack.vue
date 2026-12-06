@@ -23,7 +23,9 @@ const technologies = [
   { name: 'Git', image: '/pictures/git-logo.png', alt: 'Git Logo', category: 'devtools' as const },
   { name: 'GitHub', image: '/pictures/github-logo.png', alt: 'GitHub Logo', category: 'devtools' as const },
   { name: 'Nuxt', image: '/pictures/nuxt-logo.png', alt: 'Nuxt Logo', category: 'frameworks' as const },
-  { name: 'TypeScript', image: '/pictures/typescript-logo.png', alt: 'TypeScript Logo', category: 'frameworks' as const }
+  { name: 'TypeScript', image: '/pictures/typescript-logo.png', alt: 'TypeScript Logo', category: 'frameworks' as const },
+  { name: 'Render', image: '/pictures/render-logo.svg', alt: 'Render Logo', category: 'deployment' as const },
+  { name: 'Vercel', image: '/pictures/vercel-logo.svg', alt: 'Vercel Logo', category: 'deployment' as const }
 ]
 
 const categoryLabels = [
