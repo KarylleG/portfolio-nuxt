@@ -34,7 +34,7 @@ const hobbies = [
   <div class="page-section">
     <section class="about-section">
       <div class="about-image">
-        <img src="/pictures/about-me-profile.webp" alt="Karylle Gimalalud">
+        <img src="/pictures/about-me-profile.webp" alt="Karylle Gimalalud" width="600" height="600">
       </div>
       <div class="about-text">
         <PageTitle text="About Me" />

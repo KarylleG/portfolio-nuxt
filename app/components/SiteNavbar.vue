@@ -17,7 +17,7 @@ const closeMenu = () => {
   <nav class="navbar portfolio-navbar items-center justify-between px-4">
     <div class="navbar-start">
       <NuxtLink class="logo portfolio-logo" to="/" @click="closeMenu">
-        <img src="/pictures/gimalalud-website-logo.webp" alt="Karylle logo">
+        <img src="/pictures/gimalalud-website-logo.webp" alt="Karylle logo" width="128" height="128">
         <span>Karylle</span>
       </NuxtLink>
     </div>

@@ -9,7 +9,7 @@ defineProps<{
 
 <template>
   <article class="tech-card" :class="category">
-    <img :src="image" :alt="alt">
+    <img :src="image" :alt="alt" width="52" height="52" loading="lazy" decoding="async">
     <h3>{{ name }}</h3>
   </article>
 </template>

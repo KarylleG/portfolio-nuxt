@@ -14,7 +14,7 @@ defineProps<{
     rel="noopener noreferrer"
     :aria-label="`${label} (opens in a new tab)`"
   >
-    <img :src="image" alt="">
+    <img :src="image" alt="" width="20" height="20">
     {{ label }}
   </a>
 </template>

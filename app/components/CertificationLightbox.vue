@@ -50,7 +50,7 @@ onBeforeUnmount(() => {
           <button class="lightbox-close" type="button" aria-label="Close certificate preview" @click="close">
             ×
           </button>
-          <img :src="image" :alt="title">
+          <img :src="image" :alt="title" width="1600" height="1236">
           <p>{{ title }}</p>
         </div>
       </div>
