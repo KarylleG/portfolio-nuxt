@@ -31,8 +31,8 @@ const closeMenu = () => {
     </div>
 
     <div class="navbar-end hidden gap-2 lg:flex">
-      <ThemeToggle />
       <NuxtLink class="btn contact-link" to="/contact-me" @click="closeMenu">Contact Me</NuxtLink>
+      <ThemeToggle />
     </div>
 
     <div class="dropdown mobile-nav flex items-center gap-1 lg:hidden">
