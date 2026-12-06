@@ -19,6 +19,7 @@ const technologies = [
   { name: 'MongoDB', image: '/pictures/mongodb-logo.png', alt: 'MongoDB Logo', category: 'database' as const },
   { name: 'VS Code', image: '/pictures/visual-studio-code-logo.png', alt: 'Visual Studio Code Logo', category: 'devtools' as const },
   { name: 'Android Studio', image: '/pictures/android-studio-logo.png', alt: 'Android Studio Logo', category: 'devtools' as const },
+  { name: 'SSMS', image: '/pictures/sql-server-management-studio-logo.png', alt: 'SQL Server Management Studio Logo', category: 'devtools' as const },
   { name: 'Git', image: '/pictures/git-logo.png', alt: 'Git Logo', category: 'devtools' as const },
   { name: 'GitHub', image: '/pictures/github-logo.png', alt: 'GitHub Logo', category: 'devtools' as const },
   { name: 'Nuxt', image: '/pictures/nuxt-logo.png', alt: 'Nuxt Logo', category: 'frameworks' as const },
