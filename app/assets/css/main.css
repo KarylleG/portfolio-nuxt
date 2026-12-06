@@ -784,28 +784,6 @@ a {
   height: 20px;
 }
 
-.error-page {
-  display: flex;
-  min-height: 100vh;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 15px;
-  background: #2B2B2B;
-  color: #E0E0E0;
-  text-align: center;
-}
-
-.error-page h1 {
-  font-family: 'Poppins', sans-serif;
-}
-
-.error-code {
-  color: #7D7D7D;
-  font-size: 6rem;
-  font-weight: bold;
-}
-
 /*
  * DaisyUI navbar structure with the portfolio's existing visual style.
  * The custom properties are shared navbar tokens: every interactive item
