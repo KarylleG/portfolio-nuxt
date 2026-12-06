@@ -768,13 +768,14 @@ a {
   line-height: 1.4;
 }
 
+/* Solid tints (a little green or red mixed into the #404040 card) keep the text easy to read. */
 .contact-form-status.is-success {
-  background: rgba(46, 204, 113, 0.15);
+  background: #3D5547;
   color: #8FE3B0;
 }
 
 .contact-form-status.is-error {
-  background: rgba(231, 76, 60, 0.15);
+  background: #59423F;
   color: #F5A49B;
 }
 
