@@ -419,12 +419,11 @@ a {
   text-align: center;
 }
 
-/* Left-aligned: long centered paragraphs are harder to read. */
 .hobby-card p {
   padding: 12px 4px 0;
   font-size: var(--fs-small);
   line-height: 1.65;
-  text-align: left;
+  text-align: center;
 }
 
 .tech-intro {
