@@ -754,10 +754,35 @@ a {
   outline-offset: 3px;
 }
 
+.contact-submit:disabled {
+  cursor: wait;
+  opacity: 0.7;
+}
+
 .contact-form-status {
-  color: #B5B5B5;
-  font-size: 13px;
+  border-radius: 10px;
+  padding: 10px 14px;
+  font-size: 14px;
   line-height: 1.4;
+}
+
+.contact-form-status.is-success {
+  background: rgba(46, 204, 113, 0.15);
+  color: #8FE3B0;
+}
+
+.contact-form-status.is-error {
+  background: rgba(231, 76, 60, 0.15);
+  color: #F5A49B;
+}
+
+/* Spam trap field: moved off-screen so people never see it. */
+.contact-trap {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
 }
 
 /* Same 38px pill as the site's other secondary buttons. */
