@@ -39,7 +39,7 @@ const goHome = () => clearError({ redirect: '/' })
 .error-description {
   max-width: 500px;
   padding-top: 10px;
-  font-size: 17px;
+  font-size: var(--fs-body);
   line-height: 1.5;
 }
 
