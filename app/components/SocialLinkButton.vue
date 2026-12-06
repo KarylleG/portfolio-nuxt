@@ -7,8 +7,14 @@ defineProps<{
 </script>
 
 <template>
-  <a class="social-link" :href="url" target="_blank" rel="noopener noreferrer">
-    <img :src="image" :alt="`${label} Logo`">
+  <a
+    class="social-link"
+    :href="url"
+    target="_blank"
+    rel="noopener noreferrer"
+    :aria-label="`${label} (opens in a new tab)`"
+  >
+    <img :src="image" alt="">
     {{ label }}
   </a>
 </template>

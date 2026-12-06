@@ -593,53 +593,75 @@ a {
   transform: scale(0.95);
 }
 
-/* Fill the screen below the 65px navbar and center the content with Flexbox. */
+/*
+ * Fill the screen below the 65px navbar and center the content.
+ * A grid puts the heading and paragraph in one column and the links beside
+ * the paragraph's row, so the links stay centered on the paragraph however
+ * long it is or however the heading wraps.
+ */
 .contact-section {
-  display: flex;
+  display: grid;
   min-height: calc(100vh - 65px);
-  align-items: center;
+  grid-template-columns: minmax(0, 500px) auto;
+  align-content: center;
   justify-content: center;
-  gap: 40px;
+  column-gap: 40px;
   padding: 40px 20px;
 }
 
 .contact-text {
-  width: 100%;
-  max-width: 500px;
+  display: contents;
 }
 
 .contact-text .page-title {
+  grid-column: 1;
+  grid-row: 1;
   font-weight: bold;
   text-align: left;
 }
 
+.contact-text p {
+  grid-column: 1;
+  grid-row: 2;
+}
+
 .social-links {
   display: flex;
+  grid-column: 2;
+  grid-row: 2;
+  align-self: center;
   align-items: center;
   flex-direction: column;
   gap: 10px;
-  /* Skip past the heading so the links line up with the middle of the paragraph. */
-  margin-top: 92px;
 }
 
+/* Same 38px pill as the site's other secondary buttons. */
 .social-link {
   display: flex;
   width: 190px;
-  height: 35px;
+  height: 38px;
+  box-sizing: border-box;
   align-items: center;
   justify-content: center;
   gap: 8px;
-  border-radius: 4px;
-  padding: 8px;
+  border-radius: 999px;
+  padding: 0 16px;
   background: #404040;
   color: #E0E0E0;
   font-family: 'Inter', sans-serif;
   font-size: 15px;
-  transition: background-color 0.3s ease, color 0.3s ease;
+  font-weight: 500;
 }
 
 .social-link:hover {
-  background: #7D7D7D;
+  background: #5A5A5A;
+  color: #FFFFFF;
+  transform: translateY(-1px);
+}
+
+.social-link:focus-visible {
+  outline: 2px solid #FFFFFF;
+  outline-offset: 3px;
 }
 
 .social-link img {
@@ -868,7 +890,8 @@ a {
   }
 
   .hero-links .portfolio-button,
-  .cert-verify-button {
+  .cert-verify-button,
+  .social-link {
     transition: background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
   }
 }
@@ -912,11 +935,14 @@ a {
     text-align: center;
   }
 
+  /* One column on small screens: heading, paragraph, then the links. */
   .contact-section {
-    gap: 20px;
+    grid-template-columns: minmax(0, 500px);
   }
 
   .social-links {
-    margin-top: 0;
+    grid-column: 1;
+    grid-row: 3;
+    margin-top: 20px;
   }
 }
