@@ -4,6 +4,16 @@ export default defineNuxtConfig({
   devtools: { enabled: true },
   modules: ['@nuxtjs/tailwindcss'],
   css: ['~/assets/css/main.css'],
+  // Server-only settings for the contact form (never sent to the browser).
+  // Fill them in with NUXT_CONTACT_EMAIL_USER, NUXT_CONTACT_EMAIL_PASSWORD and
+  // NUXT_CONTACT_EMAIL_TO in a .env file or your host's environment settings.
+  runtimeConfig: {
+    contactEmail: {
+      user: '',
+      password: '',
+      to: ''
+    }
+  },
   postcss: {
     plugins: {
       'tailwindcss/nesting': false
