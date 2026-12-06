@@ -670,12 +670,14 @@ a {
   font-family: 'Poppins', sans-serif;
   font-size: var(--fs-form-title);
   font-weight: 600;
+  text-align: center;
 }
 
 .contact-card-intro {
   margin-top: 4px;
   color: #B5B5B5;
   font-size: 14px;
+  text-align: center;
 }
 
 .contact-form {
