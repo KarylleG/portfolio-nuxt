@@ -10,5 +10,8 @@ useSeoMeta({
 </script>
 
 <template>
-  <HomeHero />
+  <div>
+    <ThemeToggle class="theme-toggle-corner" />
+    <HomeHero />
+  </div>
 </template>
