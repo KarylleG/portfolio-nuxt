@@ -7,7 +7,7 @@
       <NuxtLink class="portfolio-button" to="/about">About Me</NuxtLink>
       <NuxtLink class="portfolio-button" to="/tech-stack">Tech Stack</NuxtLink>
       <NuxtLink class="portfolio-button" to="/certifications">Certifications</NuxtLink>
-      <NuxtLink class="portfolio-button" to="/contact-me">Contact Me</NuxtLink>
+      <NuxtLink class="portfolio-button hero-cta" to="/contact-me">Contact Me</NuxtLink>
     </div>
   </section>
 </template>
