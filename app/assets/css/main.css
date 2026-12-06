@@ -18,6 +18,16 @@
   --fs-small: clamp(0.875rem, 0.821rem + 0.24vw, 1rem); /* 14px → 16px */
 }
 
+/*
+ * Keep the browser's own parts (like the scrollbar) dark. "html:root" is
+ * slightly more specific than daisyUI's ":root { color-scheme: light }",
+ * which would otherwise turn the scrollbar white on computers in light mode.
+ */
+html:root {
+  color-scheme: dark;
+  scrollbar-color: #5A5A5A #2B2B2B; /* thumb, track */
+}
+
 * {
   text-decoration: none;
   margin: 0;
