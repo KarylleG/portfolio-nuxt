@@ -487,6 +487,10 @@ a {
   border-color: #9B59B6;
 }
 
+.deployment {
+  border-color: #E67E22;
+}
+
 .certifications-page > .page-title {
   padding-top: 5px;
   font-weight: bold;

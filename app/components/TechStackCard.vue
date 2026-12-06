@@ -3,7 +3,7 @@ defineProps<{
   name: string
   image: string
   alt: string
-  category: 'frontend' | 'database' | 'devtools' | 'frameworks'
+  category: 'frontend' | 'database' | 'devtools' | 'frameworks' | 'deployment'
 }>()
 </script>
 

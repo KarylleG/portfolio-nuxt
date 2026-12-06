@@ -30,7 +30,8 @@ const categoryLabels = [
   { label: 'Frontend', category: 'frontend' },
   { label: 'Database', category: 'database' },
   { label: 'Development Tools', category: 'devtools' },
-  { label: 'Frameworks', category: 'frameworks' }
+  { label: 'Frameworks', category: 'frameworks' },
+  { label: 'Deployment', category: 'deployment' }
 ]
 </script>
 
