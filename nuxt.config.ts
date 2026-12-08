@@ -27,14 +27,6 @@ export default defineNuxtConfig({
       htmlAttrs: {
         lang: 'en'
       },
-      // Apply the saved light/dark choice before the page is drawn, so it
-      // doesn't flash the dark theme first (see ThemeToggle.vue).
-      script: [
-        {
-          innerHTML: "try{var t=localStorage.getItem('theme');if(t==='portfolio-light'||t==='portfolio'){document.documentElement.dataset.theme=t}}catch(e){}",
-          tagPosition: 'head'
-        }
-      ],
       link: [
         // ?v=3 makes browsers fetch the KG favicon instead of a cached old one.
         { rel: 'icon', type: 'image/x-icon', sizes: '16x16 32x32 48x48', href: '/favicon.ico?v=3' },

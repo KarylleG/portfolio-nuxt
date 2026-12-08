@@ -1,9 +1,8 @@
 <script setup lang="ts">
 /*
  * daisyUI "theme controller using a swap": a checkbox that shows a moon on
- * the dark theme and a sun on the light theme. The chosen theme is saved so
- * it stays the same on every page and the next visit (see nuxt.config.ts,
- * which applies it before the page is shown).
+ * the dark theme and a sun on the light theme. The choice lasts while moving
+ * between pages but isn't saved: every visit and reload opens in dark mode.
  */
 const LIGHT = 'portfolio-light'
 const DARK = 'portfolio'
@@ -15,13 +14,7 @@ onMounted(() => {
 })
 
 const toggleTheme = () => {
-  const theme = isLight.value ? LIGHT : DARK
-  document.documentElement.dataset.theme = theme
-  try {
-    localStorage.setItem('theme', theme)
-  } catch {
-    // Saving can fail in private browsing; the theme still changes for this visit.
-  }
+  document.documentElement.dataset.theme = isLight.value ? LIGHT : DARK
 }
 </script>
 
