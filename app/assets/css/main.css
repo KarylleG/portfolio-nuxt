@@ -514,10 +514,16 @@ a {
   font-family: 'Inter', sans-serif;
 }
 
+/* Cards all respond to hover the same way: a small lift, a lighter fill and a soft shadow. */
+.hobby-card:hover,
 .tech-card:hover {
-  transform: translateY(-8px);
+  transform: translateY(-4px);
   background: var(--c-surface-hover);
-  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.3);
+}
+
+.certification-card:hover {
+  transform: translateY(-4px);
 }
 
 .hobby-icon {
@@ -1236,8 +1242,13 @@ a {
 }
 
 @media (prefers-reduced-motion: no-preference) {
+  .hobby-card,
   .tech-card {
-    transition: background-color 0.3s ease, box-shadow 0.3s ease, transform 0.3s ease;
+    transition: background-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
+  }
+
+  .certification-card {
+    transition: box-shadow 0.25s ease, transform 0.25s ease;
   }
 
   .hero-links .portfolio-button,
