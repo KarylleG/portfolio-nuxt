@@ -29,21 +29,36 @@
   --space-2xl: 64px;
   --space-3xl: 96px;
 
-  /* Dark theme colors (the default). The light theme below swaps them. */
-  --c-bg: #2B2B2B; /* page background */
-  --c-surface: #404040; /* navbar, cards, buttons */
-  --c-surface-hover: #4D4D4D;
-  --c-muted: #5A5A5A; /* borders, active and hovered items */
-  --c-border: #555555;
-  --c-text: #E0E0E0;
+  /*
+   * Dark theme colors (the default). The light theme below swaps them.
+   * A near-black page with slightly lighter, outlined cards, and one soft
+   * lavender accent for buttons, the current nav item and icons.
+   */
+  --c-bg: #1C1C1C; /* page background */
+  --c-surface: #262626; /* cards, buttons */
+  --c-surface-hover: #303030;
+  --c-nav-bg: #2A2A2A; /* lighter than the page, so the navbar reads as its own bar */
+  --c-muted: #444444; /* hovered buttons, scrollbar */
+  --c-input-border: #6B6B6B; /* 3.2:1 on the page, so form fields are easy to find */
+  --c-border: #363636; /* card and navbar outlines */
+  --c-text: #E6E6E6;
   --c-text-strong: #FFFFFF;
-  --c-text-soft: #B5B5B5;
+  --c-text-soft: #B8B8B8;
   --c-placeholder: #8A8A8A;
   --c-focus: #FFFFFF;
-  --c-accent: #E0E0E0; /* filled call-to-action buttons */
-  --c-accent-hover: #FFFFFF;
-  --c-accent-active: #CFCFCF;
-  --c-accent-text: #2B2B2B;
+  --c-accent: #C4B5FD; /* lavender: filled call-to-action buttons */
+  --c-accent-hover: #DDD6FE;
+  --c-accent-active: #A78BFA;
+  --c-accent-text: #1C1C1C;
+  --c-accent-ink: #C4B5FD; /* accent as text: current nav item, icons */
+  --c-accent-tint: rgba(196, 181, 253, 0.14); /* faint lavender fill behind them */
+
+  /* Tech stack categories: pastels as light as the lavender, so none shouts. */
+  --c-cat-frontend: #93C5FD;
+  --c-cat-database: #86EFAC;
+  --c-cat-devtools: #FDE68A;
+  --c-cat-frameworks: #F9A8D4;
+  --c-cat-deployment: #FDBA74;
   --c-success-bg: #3D5547;
   --c-success-text: #8FE3B0;
   --c-error-bg: #59423F;
@@ -64,10 +79,20 @@
   --c-text-soft: #5A5A5A;
   --c-placeholder: #767676;
   --c-focus: #2B2B2B;
-  --c-accent: #2B2B2B;
-  --c-accent-hover: #111111;
-  --c-accent-active: #404040;
+  --c-accent: #6D28D9; /* deep violet, the light-theme partner of lavender */
+  --c-accent-hover: #5B21B6;
+  --c-accent-active: #4C1D95;
   --c-accent-text: #FFFFFF;
+  --c-nav-bg: #FFFFFF;
+  --c-accent-ink: #6D28D9; /* deeper violet: pastel lavender is too faint on white */
+  --c-accent-tint: rgba(109, 40, 217, 0.1);
+  --c-input-border: #8A8A8A;
+  /* Deeper versions of the category colors: pastels would vanish on white. */
+  --c-cat-frontend: #2563EB;
+  --c-cat-database: #16A34A;
+  --c-cat-devtools: #A16207;
+  --c-cat-frameworks: #DB2777;
+  --c-cat-deployment: #EA580C;
   --c-success-bg: #E3F4EA;
   --c-success-text: #1D6B3B;
   --c-error-bg: #FBE6E3;
@@ -351,7 +376,7 @@ a {
   align-items: center;
   justify-content: center;
   min-height: 35px;
-  border: 0;
+  border: 1px solid var(--c-border);
   border-radius: 4px;
   padding: 8px 15px;
   background: var(--c-surface);
@@ -441,6 +466,7 @@ a {
 
 /* Contact is the hero's call to action, styled like the navbar's Contact button. */
 .hero-links .hero-cta {
+  border-color: transparent; /* the fill shows through, in every state */
   background: var(--c-accent);
   color: var(--c-accent-text);
   font-weight: 600;
@@ -507,6 +533,7 @@ a {
 
 .hobby-card {
   width: 320px;
+  border: 1px solid var(--c-border);
   border-radius: 10px;
   padding: var(--space-md);
   background: var(--c-surface);
@@ -534,8 +561,8 @@ a {
   height: 52px;
   margin: 4px auto 12px;
   border-radius: 50%;
-  background: var(--c-bg);
-  color: var(--c-text);
+  background: var(--c-accent-tint);
+  color: var(--c-accent-ink);
   font-size: 22px;
 }
 
@@ -625,23 +652,23 @@ a {
 }
 
 .frontend {
-  border-color: #4DA3FF;
+  border-color: var(--c-cat-frontend);
 }
 
 .database {
-  border-color: #2ECC71;
+  border-color: var(--c-cat-database);
 }
 
 .devtools {
-  border-color: #F1C40F;
+  border-color: var(--c-cat-devtools);
 }
 
 .frameworks {
-  border-color: #9B59B6;
+  border-color: var(--c-cat-frameworks);
 }
 
 .deployment {
-  border-color: #E67E22;
+  border-color: var(--c-cat-deployment);
 }
 
 .certifications-page > .page-title {
@@ -780,6 +807,7 @@ a {
 /* Message form card, on the right of the text (below it on small screens). */
 .contact-card {
   box-sizing: border-box;
+  border: 1px solid var(--c-border);
   border-radius: 16px;
   padding: 28px;
   background: var(--c-surface);
@@ -825,7 +853,7 @@ a {
 .contact-field textarea {
   box-sizing: border-box;
   width: 100%;
-  border: 1px solid var(--c-muted);
+  border: 1px solid var(--c-input-border);
   border-radius: 10px;
   padding: 10px 14px;
   background: var(--c-bg);
@@ -845,8 +873,9 @@ a {
 
 .contact-field input:focus,
 .contact-field textarea:focus {
-  border-color: var(--c-text);
+  border-color: var(--c-accent-ink);
   outline: none;
+  box-shadow: 0 0 0 3px var(--c-accent-tint);
 }
 
 .contact-submit {
@@ -920,6 +949,7 @@ a {
   align-items: center;
   justify-content: center;
   gap: 8px;
+  border: 1px solid var(--c-border);
   border-radius: 999px;
   padding: 0 16px;
   background: var(--c-surface);
@@ -1007,7 +1037,7 @@ a {
   justify-content: center;
   min-width: 160px;
   height: 42px;
-  border: 0;
+  border: 1px solid var(--c-border);
   border-radius: 999px;
   padding: 0 22px;
   background: var(--c-surface);
@@ -1025,6 +1055,7 @@ a {
 }
 
 .error-button-primary {
+  border-color: transparent; /* the fill shows through, in every state */
   background: var(--c-accent);
   color: var(--c-accent-text);
   font-weight: 600;
@@ -1060,16 +1091,17 @@ a {
   --nav-item-padding: 0 16px;
   --nav-item-font-size: 14px;
   --nav-item-hover: var(--c-surface-hover);
-  --nav-item-active: var(--c-muted);
+  --nav-item-active: var(--c-accent-tint);
   --nav-transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
 
   min-height: 65px;
   padding: 0 16px;
-  background: var(--c-surface);
+  border-bottom: 1px solid var(--c-border);
+  background: var(--c-nav-bg);
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.25);
   color: var(--c-text);
   font-family: 'Inter', sans-serif;
   font-size: 15px;
-  box-shadow: none;
 }
 
 .portfolio-navbar .navbar-start,
@@ -1131,7 +1163,7 @@ a {
 .portfolio-navbar .portfolio-nav-links a.router-link-active,
 .portfolio-navbar .portfolio-mobile-menu a:not(.contact-link).router-link-active {
   background: var(--nav-item-active);
-  color: var(--c-text-strong);
+  color: var(--c-accent-ink);
 }
 
 .portfolio-navbar .portfolio-nav-links a:focus-visible,

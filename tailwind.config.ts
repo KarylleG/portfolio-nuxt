@@ -26,29 +26,30 @@ export default {
   daisyui: {
     themes: [
       {
+        // Matches the dark colors in main.css: near-black page, lavender accent.
         portfolio: {
-          primary: '#7D7D7D',
-          'primary-content': '#E0E0E0',
-          secondary: '#404040',
-          'secondary-content': '#E0E0E0',
-          accent: '#E0E0E0',
-          'accent-content': '#2B2B2B',
-          neutral: '#2B2B2B',
-          'neutral-content': '#E0E0E0',
-          'base-100': '#2B2B2B',
-          'base-200': '#404040',
-          'base-300': '#5A5A5A',
-          'base-content': '#E0E0E0'
+          primary: '#C4B5FD',
+          'primary-content': '#1C1C1C',
+          secondary: '#262626',
+          'secondary-content': '#E6E6E6',
+          accent: '#C4B5FD',
+          'accent-content': '#1C1C1C',
+          neutral: '#1C1C1C',
+          'neutral-content': '#E6E6E6',
+          'base-100': '#1C1C1C',
+          'base-200': '#262626',
+          'base-300': '#363636',
+          'base-content': '#E6E6E6'
         }
       },
       {
         // Light theme for the sun/moon button (ThemeToggle.vue).
         'portfolio-light': {
-          primary: '#5A5A5A',
+          primary: '#6D28D9',
           'primary-content': '#FFFFFF',
           secondary: '#FFFFFF',
           'secondary-content': '#2B2B2B',
-          accent: '#2B2B2B',
+          accent: '#6D28D9',
           'accent-content': '#FFFFFF',
           neutral: '#E0E0E0',
           'neutral-content': '#2B2B2B',
