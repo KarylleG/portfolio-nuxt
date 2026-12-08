@@ -44,7 +44,7 @@ const hobbies = [
     </section>
     <PageTitle text="Hobbies" />
     <section class="hobbies">
-      <HobbyCard v-for="hobby in hobbies" :key="hobby.title" v-bind="hobby" />
+      <HobbyCard v-for="hobby in hobbies" v-reveal :key="hobby.title" v-bind="hobby" />
     </section>
   </div>
 </template>

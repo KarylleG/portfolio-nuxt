@@ -49,7 +49,7 @@ const categoryLabels = [
       </div>
     </section>
     <section class="tech-grid">
-      <TechStackCard v-for="technology in technologies" :key="technology.name" v-bind="technology" />
+      <TechStackCard v-for="technology in technologies" v-reveal :key="technology.name" v-bind="technology" />
     </section>
   </div>
 </template>

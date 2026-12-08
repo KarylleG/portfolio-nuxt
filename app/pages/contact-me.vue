@@ -19,6 +19,6 @@ useSeoMeta({
         <SocialLinkButton label="GitHub" image="/pictures/github-logo.webp" url="https://github.com/KarylleG" />
       </div>
     </div>
-    <ContactForm />
+    <ContactForm v-reveal />
   </section>
 </template>

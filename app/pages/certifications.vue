@@ -45,6 +45,7 @@ const closeLightbox = () => {
     <section class="certification-grid mt-6 mb-16 flex flex-wrap items-stretch justify-center gap-6">
       <CertificationCard
         v-for="certificate in professionalCertificates"
+        v-reveal
         :key="certificate.image"
         v-bind="certificate"
         @view="openLightbox"
@@ -54,6 +55,7 @@ const closeLightbox = () => {
     <section class="certification-grid mt-6 flex flex-wrap items-stretch justify-center gap-6">
       <CertificationCard
         v-for="certificate in courseCertificates"
+        v-reveal
         :key="certificate.image"
         v-bind="certificate"
         @view="openLightbox"
