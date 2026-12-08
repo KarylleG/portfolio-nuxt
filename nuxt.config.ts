@@ -20,6 +20,9 @@ export default defineNuxtConfig({
     }
   },
   app: {
+    // Fade between pages; the particles and navbar in the layout stay put.
+    // Styles are the .page-* classes in main.css.
+    pageTransition: { name: 'page', mode: 'out-in' },
     head: {
       htmlAttrs: {
         lang: 'en'
