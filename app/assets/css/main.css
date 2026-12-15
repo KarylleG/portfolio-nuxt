@@ -117,7 +117,7 @@ html:root[data-theme="portfolio-light"] {
 }
 
 /* White surfaces need a soft shadow to stand out from the light gray page. */
-[data-theme="portfolio-light"] :is(.portfolio-navbar, .hobby-card, .tech-card, .contact-card, .portfolio-button, .social-link, .error-button) {
+[data-theme="portfolio-light"] :is(.portfolio-navbar, .hobby-card, .project-card, .tech-card, .contact-card, .portfolio-button, .social-link, .error-button) {
   box-shadow: 0 1px 4px rgba(0, 0, 0, 0.12);
 }
 
@@ -543,6 +543,7 @@ a {
 
 /* Cards all respond to hover the same way: a small lift, a lighter fill and a soft shadow. */
 .hobby-card:hover,
+.project-card:hover,
 .tech-card:hover {
   transform: translateY(-4px);
   background: var(--c-surface-hover);
@@ -578,6 +579,72 @@ a {
   font-size: var(--fs-small);
   line-height: 1.65;
   text-align: center;
+}
+
+.project-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-md);
+  margin-top: var(--space-lg);
+}
+
+.project-card {
+  display: flex;
+  overflow: hidden;
+  width: 100%;
+  max-width: 480px;
+  flex-direction: column;
+  border: 1px solid var(--c-border);
+  border-radius: 10px;
+  background: var(--c-surface);
+  color: var(--c-text);
+  font-family: 'Inter', sans-serif;
+}
+
+.project-card > img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border-bottom: 1px solid var(--c-border);
+  object-fit: cover;
+}
+
+.project-card-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-sm);
+  padding: var(--space-md);
+  text-align: center;
+}
+
+.project-card h3 {
+  font-family: 'Poppins', sans-serif;
+  font-size: var(--fs-card-title);
+  font-weight: bold;
+}
+
+.project-card p {
+  font-size: var(--fs-small);
+  line-height: 1.65;
+}
+
+.project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-xs);
+}
+
+.project-tags li {
+  border-radius: 999px;
+  padding: 4px 12px;
+  background: var(--c-accent-tint);
+  color: var(--c-accent-ink);
+  font-size: 13px;
+  font-weight: 500;
 }
 
 .tech-intro {
@@ -1275,6 +1342,7 @@ a {
 
 @media (prefers-reduced-motion: no-preference) {
   .hobby-card,
+  .project-card,
   .tech-card {
     transition: background-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
   }
