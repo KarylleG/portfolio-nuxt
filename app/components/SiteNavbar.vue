@@ -4,6 +4,7 @@ const isMenuOpen = ref(false)
 const links = [
   { label: 'Home', to: '/' },
   { label: 'About', to: '/about' },
+  { label: 'Projects', to: '/projects' },
   { label: 'Tech Stack', to: '/tech-stack' },
   { label: 'Certifications', to: '/certifications' }
 ]
