@@ -18,11 +18,11 @@ const projects = [
     technologies: ['Android Studio', 'SQLite']
   },
   {
-    title: 'Portfolio Website',
-    description: 'A responsive personal portfolio with light and dark themes, a certificate viewer, and a contact form that sends messages by email.',
-    image: '/pictures/project-portfolio-website.webp',
-    alt: 'About page of the portfolio website in its dark theme',
-    technologies: ['Nuxt', 'Vue.js', 'TypeScript', 'Tailwind CSS']
+    title: 'Monita',
+    description: 'A web platform for Monito-Monita gift exchanges. Join events, share wishlists, and reveal who you are gifting after a fair, secret draw.',
+    image: '/pictures/project-monita.webp',
+    alt: 'Monita home page, gift exchange dashboard and Monito/Monita reveal screens',
+    technologies: ['Nuxt', 'Vue.js', 'TypeScript', 'MongoDB']
   }
 ]
 </script>
