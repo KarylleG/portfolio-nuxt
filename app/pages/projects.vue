@@ -11,6 +11,13 @@ useSeoMeta({
 // To add a project, put a 16:9 image in public/pictures and copy an entry below.
 const projects = [
   {
+    title: 'SweetSpend',
+    description: 'An Android expense tracker that makes budgeting sweet and simple. Log income and expenses, follow a monthly budget, and see your balance and recent transactions on one dashboard.',
+    image: '/pictures/project-sweetspend.webp',
+    alt: 'SweetSpend welcome, dashboard and new entry screens shown on three phones',
+    technologies: ['Android Studio', 'SQLite']
+  },
+  {
     title: 'Portfolio Website',
     description: 'A responsive personal portfolio with light and dark themes, a certificate viewer, and a contact form that sends messages by email.',
     image: '/pictures/project-portfolio-website.webp',
